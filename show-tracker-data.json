@@ -13,7 +13,7 @@
     "Whatnot Main": "2026-11-27T02:09:22",
     "eBay Live": "2026-11-28T02:38:00"
   },
-  "generatedAt": "2026-11-28T18:31:27-05:00",
+  "generatedAt": "2026-11-28T18:41:07-05:00",
   "noPost": [
     {
       "date": "2026-11-27",
@@ -596,9 +596,18 @@
       "verified": null
     },
     {
+      "date": "2026-11-28",
+      "end": "2026-11-28T18:31:17",
+      "id": 13,
+      "note": "",
+      "part": "A",
+      "platform": "Whatnot Footy",
+      "verified": null
+    },
+    {
       "date": "2026-11-27",
       "end": "2026-11-27T18:11:21",
-      "id": 13,
+      "id": 14,
       "note": "",
       "part": "A",
       "platform": "Whatnot Galaxy",
@@ -607,7 +616,7 @@
     {
       "date": "2026-11-27",
       "end": "2026-11-28T02:43:36",
-      "id": 14,
+      "id": 15,
       "note": "",
       "part": "B",
       "platform": "Whatnot Galaxy",
@@ -616,7 +625,7 @@
     {
       "date": "2026-11-28",
       "end": "2026-11-28T18:10:00",
-      "id": 15,
+      "id": 16,
       "note": "",
       "part": "A",
       "platform": "Whatnot Galaxy",
@@ -625,7 +634,7 @@
     {
       "date": "2026-11-27",
       "end": "2026-11-28T03:03:13",
-      "id": 16,
+      "id": 17,
       "note": "",
       "platform": "Whatnot Ice",
       "verified": null
@@ -633,7 +642,7 @@
     {
       "date": "2026-11-26",
       "end": "2026-11-27T02:09:22",
-      "id": 17,
+      "id": 18,
       "note": "",
       "part": "B",
       "platform": "Whatnot Main",
@@ -642,7 +651,7 @@
     {
       "date": "2026-11-27",
       "end": "2026-11-27T18:49:00",
-      "id": 18,
+      "id": 19,
       "note": "",
       "part": "B",
       "platform": "Whatnot Main",
@@ -651,7 +660,7 @@
     {
       "date": "2026-11-27",
       "end": "2026-11-28T01:55:00",
-      "id": 19,
+      "id": 20,
       "note": "",
       "part": "C",
       "platform": "Whatnot Main",
@@ -660,7 +669,7 @@
     {
       "date": "2026-11-27",
       "end": "2026-11-28T02:38:00",
-      "id": 20,
+      "id": 21,
       "note": "",
       "platform": "eBay Live",
       "verified": null
