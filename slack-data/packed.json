@@ -1,6 +1,6 @@
 {
   "channel": "G0C1YNLJXBJ",
-  "fetched_at": "2026-11-28T16:36:04.372967-05:00",
+  "fetched_at": "2026-11-28T17:08:35.059821-05:00",
   "messages": [
     {
       "ts": "1795212388",
@@ -300,6 +300,20 @@
       "ts": "1795899240",
       "post_date": "2026-11-28",
       "text": "SHOW: WN-FOOTY B\nDATE: 11/26\nPKGS: 92 USPS\n\nSHOW: EBAY-LIVE\nDATE: 11/26\nPKGS: 66 USPS\n\nSHOW: FL-BK\nDATE: 11/26\nPKGS: 110 USPS 6 UPS",
+      "subtype": null,
+      "user": ""
+    },
+    {
+      "ts": "1795903220",
+      "post_date": "2026-11-28",
+      "text": "SHOW: WN-CARDSHOP\nDATE: 11/26/2026\nPkgs: 134 USPS, 3 UPS\n\nSHOW: TIKTOK\nDATE: 11/26/2026\nPkgs: 80 USPS, 1 UPS",
+      "subtype": null,
+      "user": ""
+    },
+    {
+      "ts": "1795903367",
+      "post_date": "2026-11-28",
+      "text": "SHOW: WN-HK\nDATE: 11/26/2026\nPKGS: 77 USPS\n\nSHOW: FL-MLB\nDATE: 11/26/26\nPKGS: 201 USPS, 1 UPS, 4 FEDEX",
       "subtype": null,
       "user": ""
     }
