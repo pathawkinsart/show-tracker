@@ -1,6 +1,6 @@
 {
   "channel": "C0C19E8SQ58",
-  "fetched_at": "2026-11-28T17:08:35.059821-05:00",
+  "fetched_at": "2026-11-28T18:14:35.956071-05:00",
   "messages": [
     {
       "ts": "1795154700",
@@ -1154,6 +1154,27 @@
       "ts": "1795857322",
       "post_date": "2026-11-28",
       "text": "WTH FL BK A 11/27 B (Break 307 had boxes/slabs on the wheel, so those will be in different bins)",
+      "subtype": null,
+      "user": ""
+    },
+    {
+      "ts": "1795906920",
+      "post_date": "2026-11-28",
+      "text": "WTH-PK-FL-A\n11/28",
+      "subtype": null,
+      "user": ""
+    },
+    {
+      "ts": "1795906980",
+      "post_date": "2026-11-28",
+      "text": "WTH FL FB 02 A 11/28\n*Looks like Break #428 was taken back for MyHobby sorting but it was in our show today” 👍",
+      "subtype": null,
+      "user": ""
+    },
+    {
+      "ts": "1795907400",
+      "post_date": "2026-11-28",
+      "text": "WTH WN ENT A 11/28",
       "subtype": null,
       "user": ""
     }
