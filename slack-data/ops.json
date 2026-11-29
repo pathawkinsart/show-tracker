@@ -1,6 +1,6 @@
 {
   "channel": "C0C19E8SQ58",
-  "fetched_at": "2026-11-29T00:35:19-05:00",
+  "fetched_at": "2026-11-29T01:10:05-05:00",
   "messages": [
     {
       "ts": "1795238940",
@@ -125,6 +125,13 @@
       "ts": "1795304520",
       "post_date": "2026-11-21",
       "text": "WTH-FL-PK-A 11/17",
+      "subtype": null,
+      "user": ""
+    },
+    {
+      "ts": "1795305720",
+      "post_date": "2026-11-21",
+      "text": "WTH FL BK 2A",
       "subtype": null,
       "user": ""
     },
@@ -612,6 +619,20 @@
       "user": ""
     },
     {
+      "ts": "1795614000",
+      "post_date": "2026-11-25",
+      "text": "The slips are all showing B show, so I'm going to assume you meant WTH FOOTY B 11/24",
+      "subtype": null,
+      "user": ""
+    },
+    {
+      "ts": "1795614120",
+      "post_date": "2026-11-25",
+      "text": "WTH eBay 11/24 (A or B)",
+      "subtype": null,
+      "user": ""
+    },
+    {
       "ts": "1795647720",
       "post_date": "2026-11-25",
       "text": "Wth 2a 11/25",
@@ -731,6 +752,13 @@
       "user": ""
     },
     {
+      "ts": "1795680780",
+      "post_date": "2026-11-26",
+      "text": "Also, we ran boxes and a case on the wheel 2 times tonight, if there are any questions there please",
+      "subtype": null,
+      "user": ""
+    },
+    {
       "ts": "1795681200",
       "post_date": "2026-11-26",
       "text": "11-25-26 GALAXY NIGHT SHOW",
@@ -741,6 +769,13 @@
       "ts": "1795692660",
       "post_date": "2026-11-26",
       "text": "WTH FOOTY 11/25 A (cont.)",
+      "subtype": null,
+      "user": ""
+    },
+    {
+      "ts": "1795698960",
+      "post_date": "2026-11-26",
+      "text": "WTH-EL-PP 11/25 is what were looking for, for a title when posting here",
       "subtype": null,
       "user": ""
     },
