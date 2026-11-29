@@ -7,13 +7,13 @@
     "Fanatics Repack": "2026-11-27T00:46:19",
     "TikTok Card Shop": "2026-11-27T18:37:00",
     "Whatnot Card Shop": "2026-11-28T03:32:51",
-    "Whatnot Footy": "2026-11-27T18:30:17",
+    "Whatnot Footy": "2026-11-28T18:31:17",
     "Whatnot Galaxy": "2026-11-27T18:11:21",
     "Whatnot Ice": "2026-11-28T03:03:13",
     "Whatnot Main": "2026-11-27T02:09:22",
     "eBay Live": "2026-11-28T02:38:00"
   },
-  "generatedAt": "2026-11-29T15:56:23-05:00",
+  "generatedAt": "2026-11-29T16:09:13-05:00",
   "noPost": [
     {
       "date": "2026-11-28",
@@ -291,7 +291,7 @@
           191,
           123,
           92,
-          null
+          264
         ],
         "Whatnot Galaxy": [
           49,
@@ -350,7 +350,7 @@
         1708,
         1600,
         775,
-        null
+        264
       ],
       "weekEnd": "2026-11-29",
       "weekStart": "2026-11-23"
@@ -428,7 +428,7 @@
         191,
         123,
         92,
-        null
+        264
       ],
       "Whatnot Galaxy": [
         49,
@@ -487,7 +487,7 @@
       1708,
       1600,
       775,
-      null
+      264
     ],
     "weekEnd": "2026-11-29",
     "weekStart": "2026-11-23"
@@ -633,27 +633,9 @@
       "verified": null
     },
     {
-      "date": "2026-11-27",
-      "end": "2026-11-27T18:30:17",
-      "id": 17,
-      "note": "",
-      "part": "A",
-      "platform": "Whatnot Footy",
-      "verified": null
-    },
-    {
-      "date": "2026-11-27",
-      "end": "2026-11-28T04:12:24",
-      "id": 18,
-      "note": "",
-      "part": "B",
-      "platform": "Whatnot Footy",
-      "verified": null
-    },
-    {
       "date": "2026-11-28",
       "end": "2026-11-28T18:31:17",
-      "id": 19,
+      "id": 17,
       "note": "",
       "part": "A",
       "platform": "Whatnot Footy",
@@ -662,7 +644,7 @@
     {
       "date": "2026-11-28",
       "end": "2026-11-29T03:55:08",
-      "id": 20,
+      "id": 18,
       "note": "",
       "part": "B",
       "platform": "Whatnot Footy",
@@ -671,7 +653,7 @@
     {
       "date": "2026-11-27",
       "end": "2026-11-27T18:11:21",
-      "id": 21,
+      "id": 19,
       "note": "",
       "part": "A",
       "platform": "Whatnot Galaxy",
@@ -680,7 +662,7 @@
     {
       "date": "2026-11-27",
       "end": "2026-11-28T02:43:36",
-      "id": 22,
+      "id": 20,
       "note": "",
       "part": "B",
       "platform": "Whatnot Galaxy",
@@ -689,7 +671,7 @@
     {
       "date": "2026-11-28",
       "end": "2026-11-28T18:10:00",
-      "id": 23,
+      "id": 21,
       "note": "",
       "part": "A",
       "platform": "Whatnot Galaxy",
@@ -698,7 +680,7 @@
     {
       "date": "2026-11-28",
       "end": "2026-11-29T02:33:04",
-      "id": 24,
+      "id": 22,
       "note": "",
       "part": "B",
       "platform": "Whatnot Galaxy",
@@ -707,7 +689,7 @@
     {
       "date": "2026-11-27",
       "end": "2026-11-28T03:03:13",
-      "id": 25,
+      "id": 23,
       "note": "",
       "platform": "Whatnot Ice",
       "verified": null
@@ -715,7 +697,7 @@
     {
       "date": "2026-11-26",
       "end": "2026-11-27T02:09:22",
-      "id": 26,
+      "id": 24,
       "note": "",
       "part": "B",
       "platform": "Whatnot Main",
@@ -724,7 +706,7 @@
     {
       "date": "2026-11-27",
       "end": "2026-11-27T18:49:00",
-      "id": 27,
+      "id": 25,
       "note": "",
       "part": "B",
       "platform": "Whatnot Main",
@@ -733,7 +715,7 @@
     {
       "date": "2026-11-27",
       "end": "2026-11-28T01:55:00",
-      "id": 28,
+      "id": 26,
       "note": "",
       "part": "C",
       "platform": "Whatnot Main",
@@ -742,7 +724,7 @@
     {
       "date": "2026-11-28",
       "end": "2026-11-28T20:55:56",
-      "id": 29,
+      "id": 27,
       "note": "",
       "part": "A",
       "platform": "Whatnot Main",
@@ -751,7 +733,7 @@
     {
       "date": "2026-11-28",
       "end": "2026-11-29T03:56:14",
-      "id": 30,
+      "id": 28,
       "note": "",
       "part": "C",
       "platform": "Whatnot Main",
@@ -760,7 +742,7 @@
     {
       "date": "2026-11-29",
       "end": "2026-11-29T12:15:00",
-      "id": 31,
+      "id": 29,
       "note": "",
       "part": "A",
       "platform": "Whatnot Main",
@@ -769,7 +751,7 @@
     {
       "date": "2026-11-27",
       "end": "2026-11-28T02:38:00",
-      "id": 32,
+      "id": 30,
       "note": "",
       "platform": "eBay Live",
       "verified": null
@@ -777,7 +759,7 @@
     {
       "date": "2026-11-28",
       "end": "2026-11-28T20:04:14",
-      "id": 33,
+      "id": 31,
       "note": "",
       "platform": "eBay Live",
       "verified": null
