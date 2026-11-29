@@ -13,7 +13,7 @@
     "Whatnot Main": "2026-11-27T02:09:22",
     "eBay Live": "2026-11-28T02:38:00"
   },
-  "generatedAt": "2026-11-28T20:02:58-05:00",
+  "generatedAt": "2026-11-28T20:08:54-05:00",
   "noPost": [
     {
       "date": "2026-11-27",
@@ -687,6 +687,14 @@
       "date": "2026-11-27",
       "end": "2026-11-28T02:38:00",
       "id": 23,
+      "note": "",
+      "platform": "eBay Live",
+      "verified": null
+    },
+    {
+      "date": "2026-11-28",
+      "end": "2026-11-28T20:04:14",
+      "id": 24,
       "note": "",
       "platform": "eBay Live",
       "verified": null

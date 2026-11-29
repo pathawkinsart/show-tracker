@@ -1,6 +1,6 @@
 {
   "channel": "C0C19E8SQ58",
-  "fetched_at": "2026-11-28T20:02:50.303094-05:00",
+  "fetched_at": "2026-11-28T20:08:42.952232-05:00",
   "messages": [
     {
       "ts": "1795154700",
@@ -1196,6 +1196,13 @@
       "ts": "1795912360",
       "post_date": "2026-11-28",
       "text": "WTH-2A 11/28\nPlease note: MikeLowrey had a personal purchase that has some cards that want grading they are in a team bag with a sticky note!!",
+      "subtype": null,
+      "user": ""
+    },
+    {
+      "ts": "1795914254",
+      "post_date": "2026-11-28",
+      "text": "WTH EBAY LIVE 11/28\nNotes:\nDid not fill breaks 1128-1 and 1128-2 so there is no breaks labeled as so in the spreadsheet\nAll spots in the randoms have been refunded that did not fill",
       "subtype": null,
       "user": ""
     }
