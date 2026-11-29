@@ -1,6 +1,6 @@
 {
   "channel": "G0C1YNLJXBJ",
-  "fetched_at": "2026-11-29T16:08:09-05:00",
+  "fetched_at": "2026-11-29T16:17:25-05:00",
   "messages": [
     {
       "ts": "1795293225",
@@ -314,6 +314,13 @@
       "ts": "1795985954",
       "post_date": "2026-11-29",
       "text": "SHOW: WN-FOOTY A\nDATE: 11/27\nPKGS: 140 USPS\n\nSHOW: WN-FOOTY B\nDATE: 11/27\nPKGS: 124 USPS",
+      "subtype": null,
+      "user": ""
+    },
+    {
+      "ts": "1795986300",
+      "post_date": "2026-11-29",
+      "text": "SHOW :WN-GALAXY\nDATE: 11/27/26 A\nPkgs: 84 USPS",
       "subtype": null,
       "user": ""
     }
