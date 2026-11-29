@@ -13,11 +13,23 @@
     "Whatnot Main": "2026-11-27T02:09:22",
     "eBay Live": "2026-11-28T02:38:00"
   },
-  "generatedAt": "2026-11-28T23:56:29-05:00",
+  "generatedAt": "2026-11-29T00:04:18-05:00",
   "noPost": [
     {
-      "date": "2026-11-27",
+      "date": "2026-11-28",
+      "platform": "Whatnot Card Shop"
+    },
+    {
+      "date": "2026-11-28",
+      "platform": "Whatnot Ice"
+    },
+    {
+      "date": "2026-11-28",
       "platform": "Fanatics Repack"
+    },
+    {
+      "date": "2026-11-28",
+      "platform": "TikTok Card Shop"
     }
   ],
   "premier": {
@@ -732,6 +744,6 @@
       "hours": 168
     }
   },
-  "today": "2026-11-28",
+  "today": "2026-11-29",
   "version": 1
 }
