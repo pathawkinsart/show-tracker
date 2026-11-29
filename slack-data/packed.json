@@ -1,6 +1,6 @@
 {
   "channel": "G0C1YNLJXBJ",
-  "fetched_at": "2026-11-29T16:17:25-05:00",
+  "fetched_at": "2026-11-29T16:40:01-05:00",
   "messages": [
     {
       "ts": "1795293225",
@@ -321,6 +321,13 @@
       "ts": "1795986300",
       "post_date": "2026-11-29",
       "text": "SHOW :WN-GALAXY\nDATE: 11/27/26 A\nPkgs: 84 USPS",
+      "subtype": null,
+      "user": ""
+    },
+    {
+      "ts": "1795987980",
+      "post_date": "2026-11-29",
+      "text": "23- Sunday\n\nShow: FL-MLB\nDate: 11/27/2026\nPkgs: 180 USPS\n\nShow: FL-FB\nDate: 11/27/2026\nPkgs: 178 USPS",
       "subtype": null,
       "user": ""
     }
