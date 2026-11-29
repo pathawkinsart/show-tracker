@@ -1,6 +1,6 @@
 {
   "channel": "C0C19E8SQ58",
-  "fetched_at": "2026-11-29T17:09:09-05:00",
+  "fetched_at": "2026-11-29T18:26:23-05:00",
   "messages": [
     {
       "ts": "1795238940",
@@ -1154,6 +1154,13 @@
       "ts": "1795989891",
       "post_date": "2026-11-29",
       "text": "WTH-FL-PK-B 11/28",
+      "subtype": null,
+      "user": ""
+    },
+    {
+      "ts": "1795994458",
+      "post_date": "2026-11-29",
+      "text": "WTH FL FB 2A 11/29",
       "subtype": null,
       "user": ""
     }
