@@ -13,15 +13,35 @@
     "Whatnot Main": "2026-11-27T02:09:22",
     "eBay Live": "2026-11-28T02:38:00"
   },
-  "generatedAt": "2026-11-29T23:54:30-05:00",
+  "generatedAt": "2026-11-30T00:01:12-05:00",
   "noPost": [
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
+      "platform": "Whatnot Galaxy"
+    },
+    {
+      "date": "2026-11-29",
+      "platform": "Whatnot Card Shop"
+    },
+    {
+      "date": "2026-11-29",
       "platform": "Whatnot Ice"
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
+      "platform": "Fanatics Evolution"
+    },
+    {
+      "date": "2026-11-29",
       "platform": "Fanatics Repack"
+    },
+    {
+      "date": "2026-11-29",
+      "platform": "eBay Live"
+    },
+    {
+      "date": "2026-11-29",
+      "platform": "TikTok Card Shop"
     }
   ],
   "premier": {
@@ -354,143 +374,279 @@
       ],
       "weekEnd": "2026-11-29",
       "weekStart": "2026-11-23"
+    },
+    "2026-11-30": {
+      "channels": {
+        "Fanatics Baseball": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "Fanatics Blitz": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "Fanatics Evolution": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "Fanatics Jamz": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "Fanatics Repack": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "TikTok Card Shop": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "Whatnot Card Shop": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "Whatnot Footy": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "Whatnot Galaxy": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "Whatnot Ice": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "Whatnot Main": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "eBay Live": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "days": [
+        "Mon 11/30",
+        "Tue 12/01",
+        "Wed 12/02",
+        "Thu 12/03",
+        "Fri 12/04",
+        "Sat 12/05",
+        "Sun 12/06"
+      ],
+      "notes": [
+        "Shipped counts are from Slack packed posts (#breaking-shipping-updates), bucketed by the day the pack was posted. A blank cell means no packed post was made for that channel that day yet (blank, not zero).",
+        "From Nov 27, 2026 the table counts by pack day (Patrick's call, Nov 27) and is built from packed posts only \u2014 the Nov 23 SLA snapshot deltas for Whatnot are retired."
+      ],
+      "totals": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "weekEnd": "2026-12-06",
+      "weekStart": "2026-11-30"
     }
   },
   "shippedPerDay": {
     "channels": {
       "Fanatics Baseball": [
         null,
-        530,
         null,
-        376,
         null,
-        206,
-        180
+        null,
+        null,
+        null,
+        null
       ],
       "Fanatics Blitz": [
-        675,
-        501,
-        1065,
-        248,
-        475,
         null,
-        178
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       "Fanatics Evolution": [
-        84,
-        165,
-        175,
         null,
-        255,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
       "Fanatics Jamz": [
-        298,
-        168,
-        149,
         null,
-        108,
-        116,
+        null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       "Fanatics Repack": [
         null,
         null,
-        292,
         null,
-        163,
+        null,
+        null,
         null,
         null
       ],
       "TikTok Card Shop": [
-        96,
-        170,
-        159,
         null,
-        84,
-        81,
+        null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       "Whatnot Card Shop": [
-        248,
-        101,
-        266,
-        126,
         null,
-        137,
+        null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       "Whatnot Footy": [
-        254,
-        100,
-        112,
-        191,
-        123,
-        92,
-        264
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       "Whatnot Galaxy": [
-        49,
-        59,
-        53,
-        159,
-        248,
         null,
-        84
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       "Whatnot Ice": [
         null,
-        76,
-        464,
         null,
-        144,
-        77,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       "Whatnot Main": [
-        359,
-        337,
-        220,
-        558,
+        null,
+        null,
+        null,
+        null,
         null,
         null,
         null
       ],
       "eBay Live": [
-        139,
-        54,
-        50,
-        50,
         null,
-        66,
+        null,
+        null,
+        null,
+        null,
+        null,
         null
       ]
     },
     "days": [
-      "Mon 11/23",
-      "Tue 11/24",
-      "Wed 11/25",
-      "Thu 11/26",
-      "Fri 11/27",
-      "Sat 11/28",
-      "Sun 11/29"
+      "Mon 11/30",
+      "Tue 12/01",
+      "Wed 12/02",
+      "Thu 12/03",
+      "Fri 12/04",
+      "Sat 12/05",
+      "Sun 12/06"
     ],
     "notes": [
       "Shipped counts are from Slack packed posts (#breaking-shipping-updates), bucketed by the day the pack was posted. A blank cell means no packed post was made for that channel that day yet (blank, not zero).",
       "From Nov 27, 2026 the table counts by pack day (Patrick's call, Nov 27) and is built from packed posts only \u2014 the Nov 23 SLA snapshot deltas for Whatnot are retired."
     ],
     "totals": [
-      2202,
-      2261,
-      3005,
-      1708,
-      1600,
-      775,
-      706
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
-    "weekEnd": "2026-11-29",
-    "weekStart": "2026-11-23"
+    "weekEnd": "2026-12-06",
+    "weekStart": "2026-11-30"
   },
   "shows": [
     {
@@ -797,6 +953,6 @@
       "hours": 168
     }
   },
-  "today": "2026-11-29",
+  "today": "2026-11-30",
   "version": 1
 }
