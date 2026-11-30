@@ -1,6 +1,6 @@
 {
   "channel": "C0C19E8SQ58",
-  "fetched_at": "2026-11-29T19:05:28-05:00",
+  "fetched_at": "2026-11-29T19:33:14-05:00",
   "messages": [
     {
       "ts": "1795238940",
@@ -1182,6 +1182,13 @@
       "ts": "1795996740",
       "post_date": "2026-11-29",
       "text": "WTH GALAXY DAY 11/27",
+      "subtype": null,
+      "user": ""
+    },
+    {
+      "ts": "1795998088",
+      "post_date": "2026-11-29",
+      "text": "Wth 2a 11/29",
       "subtype": null,
       "user": ""
     }
