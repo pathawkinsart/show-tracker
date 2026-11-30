@@ -13,7 +13,7 @@
     "Whatnot Main": "2026-11-27T02:09:22",
     "eBay Live": "2026-11-28T02:38:00"
   },
-  "generatedAt": "2026-11-30T01:27:50-05:00",
+  "generatedAt": "2026-11-30T01:33:52-05:00",
   "noPost": [
     {
       "date": "2026-11-29",
@@ -34,10 +34,6 @@
     {
       "date": "2026-11-29",
       "platform": "Fanatics Repack"
-    },
-    {
-      "date": "2026-11-29",
-      "platform": "eBay Live"
     },
     {
       "date": "2026-11-29",
@@ -925,6 +921,14 @@
       "date": "2026-11-28",
       "end": "2026-11-28T20:04:14",
       "id": 32,
+      "note": "",
+      "platform": "eBay Live",
+      "verified": null
+    },
+    {
+      "date": "2026-11-29",
+      "end": "2026-11-30T01:31:00",
+      "id": 33,
       "note": "",
       "platform": "eBay Live",
       "verified": null
